@@ -1,0 +1,6 @@
+{
+  "name": "KAL",
+  "description": "A handcrafted indie puzzle game about a college student surviving seven days with ₹500 in a sunlit hostel notebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
